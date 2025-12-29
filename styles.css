@@ -1,0 +1,95 @@
+body {
+  background-color: #CEDFE0;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.contenedor-color{
+  display: flex;
+  justify-content: center;
+}
+
+.paleta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 50px;
+  align-content: center;
+
+}
+
+.color {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor:pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 
+    width 0.5s,
+    height 0.5s,
+    font-size 0.5s;
+}
+.color:hover {
+  border: solid black 1px;
+  width: 60px;
+  height: 60px;
+  box-shadow: 5px 10px 10px black;
+  font-size: 1.2em;
+  text-shadow: 5px 5px 6px black;
+}
+
+
+.cambiar-color{
+  width: 500px;
+  height: 500px;
+  background-color: red;
+  margin-top: 50px;
+  border-radius: 25%;
+  transition: background-color 1s;
+}
+
+footer {
+    background: #9db2c7;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  .paleta {
+    gap: 15px;
+    margin-top: 30px;
+  }
+
+  .color {
+    width: 40px;
+    height: 40px;
+    font-size: 0.75rem;
+  }
+
+  .color:hover {
+    width: 48px;
+    height: 48px;
+    font-size: 0.85rem;
+  }
+
+  .cambiar-color {
+    width: 260px;
+    height: 260px;
+    margin-top: 30px;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding: 1rem;
+  }
+}
